@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://computer-projects-iraq.github.io/sitemap.xml

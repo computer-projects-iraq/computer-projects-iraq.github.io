@@ -1,0 +1,14 @@
+# مشاريع تخرج العراق
+
+> مشاريع تخرج وبحوث تخرج لطلاب الحاسبات في العراق. التواصل عبر انستغرام: https://www.instagram.com/computer.projects.iraq/
+
+## الصفحات
+
+- [الرئيسية](https://computer-projects-iraq.github.io/): كل التخصصات وطريقة التواصل.
+- [مشاريع تخرج ذكاء اصطناعي](https://computer-projects-iraq.github.io/ai.html): أفكار مع الأدوات ونصائح لاختيار البيانات.
+- [مشاريع تخرج أمن سيبراني](https://computer-projects-iraq.github.io/cybersecurity.html): أفكار دفاعية مع الأدوات.
+- [مشاريع تخرج أجهزة طبية](https://computer-projects-iraq.github.io/medical-devices.html): أفكار أجهزة تعليمية مع القطع.
+- [مشاريع تخرج اردوينو Arduino](https://computer-projects-iraq.github.io/arduino.html): أفكار مع قائمة القطع.
+- [مشاريع تخرج مواقع وبرامج محاسبية](https://computer-projects-iraq.github.io/web-systems.html): أنظمة إدارة ومواقع وتطبيقات.
+- [كتابة بحث التخرج](https://computer-projects-iraq.github.io/research.html): ترتيب الفصول والاستعداد للمناقشة.
+- [أسئلة وأجوبة](https://computer-projects-iraq.github.io/questions.html): كيف تختار مشروع التخرج والمدة والقطع والمناقشة.
